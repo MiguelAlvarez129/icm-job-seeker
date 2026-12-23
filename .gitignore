@@ -1,0 +1,31 @@
+# Personal profile & generated factory files (stay local)
+_shared/*
+!_shared/.gitkeep
+
+# Per-run pipeline outputs (tailored CVs, job dumps, emails)
+stages/*/output/*
+!stages/*/output/.gitkeep
+
+# Root scratch / personal files
+summary.md
+notes.txt
+script.py
+notebook.ipynb
+.agent/
+*.pdf
+
+# Python environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets & OAuth credentials
+.env
+.env.*
+credentials.json
+token.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
