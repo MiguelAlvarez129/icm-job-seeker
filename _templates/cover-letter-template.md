@@ -12,4 +12,4 @@ Dear {{COMPANY_NAME}} Hiring Team,
 
 Sincerely,
 {{FULL_NAME}}
-{{EMAIL}} | {{PHONE}} | {{LINKEDIN_URL}}
+{{EMAIL}} | {{PHONE}} | {{LINKEDIN_URL}} | {{GITHUB_URL}} | {{PORTFOLIO_URL}}

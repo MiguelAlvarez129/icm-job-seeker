@@ -62,7 +62,7 @@
     #text(size: 16pt, weight: "bold")[{{FULL_NAME}}]
     #v(0.55em, weak: true)
     #text(size: 8.8pt, fill: rgb("#444444"))[
-      {{LOCATION}} | {{LINKEDIN_URL}} | {{PHONE}} | {{EMAIL_OR_MAILTO}}
+      {{LOCATION}} | {{LINKEDIN_URL}} | {{GITHUB_URL}} | {{PORTFOLIO_URL}} | {{PHONE}} | {{EMAIL_OR_MAILTO}}
     ]
   ]
 ]

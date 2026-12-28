@@ -14,7 +14,7 @@ Thank you for your time and consideration.
 
 Best regards,
 {{FULL_NAME}}
-{{EMAIL}} | {{PHONE}} | {{LINKEDIN_URL}}
+{{EMAIL}} | {{PHONE}} | {{LINKEDIN_URL}} | {{GITHUB_URL}} | {{PORTFOLIO_URL}}
 
 ---
 Notes (remove before pasting or parsing into Gmail Draft):
