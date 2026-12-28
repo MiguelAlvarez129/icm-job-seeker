@@ -9,7 +9,8 @@ Copy this exact heading structure, casing, and field formatting when writing `..
 - **Email:** {{EMAIL}}
 - **Phone:** {{PHONE}}
 - **LinkedIn:** {{LINKEDIN_URL}}
-- **GitHub / Portfolio:** {{OPTIONAL_URL_OMIT_LINE_IF_NONE}}
+- **GitHub:** {{GITHUB_URL_OMIT_LINE_IF_NONE}}
+- **Portfolio:** {{PORTFOLIO_URL_OMIT_LINE_IF_NONE}}
 
 ## Summary
 

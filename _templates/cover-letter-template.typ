@@ -32,7 +32,7 @@
     #text(size: 16pt, weight: "bold")[{{FULL_NAME}}]
     #v(0.55em, weak: true)
     #text(size: 9pt, fill: rgb("#444444"))[
-      {{LOCATION}} | {{LINKEDIN_URL}} | {{PHONE}} | {{EMAIL_OR_MAILTO}}
+      {{LOCATION}} | {{LINKEDIN_URL}} | {{GITHUB_URL}} | {{PORTFOLIO_URL}} | {{PHONE}} | {{EMAIL_OR_MAILTO}}
     ]
   ]
 ]
@@ -51,4 +51,4 @@ Dear {{COMPANY_NAME}} Hiring Team,
 
 Sincerely, \
 #strong[{{FULL_NAME}}] \
-#text(size: 9.5pt, fill: rgb("#444444"))[{{EMAIL_OR_MAILTO}} | {{PHONE}} | {{LINKEDIN_URL}}]
+#text(size: 9.5pt, fill: rgb("#444444"))[{{EMAIL_OR_MAILTO}} | {{PHONE}} | {{LINKEDIN_URL}} | {{GITHUB_URL}} | {{PORTFOLIO_URL}}]
